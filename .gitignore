@@ -1,0 +1,6 @@
+node_modules/
+.env
+uploads/materials/*
+uploads/avatars/*
+!uploads/materials/.gitkeep
+!uploads/avatars/.gitkeep
