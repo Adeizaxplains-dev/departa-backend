@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DEPARTA Backend API
 
 A complete Node.js/Express/MongoDB backend for the DEPARTA Academic Social Platform.
@@ -205,3 +206,4 @@ const discussions = await fetch(`${API_BASE}/discussions`, {
 
 ## Health Check
 Visit `GET /api/health` to confirm the API is running.
+
