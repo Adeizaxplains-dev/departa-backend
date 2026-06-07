@@ -39,8 +39,6 @@ app.use(
   cors({
     origin: [
       process.env.CLIENT_URL || "https://departa.netlify.app",
-      "http://localhost:3000",
-      "http://localhost:5500",
     ],
     credentials: true,
   })
